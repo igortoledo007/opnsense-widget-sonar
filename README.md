@@ -59,7 +59,17 @@ traffic and system resources). It never changes anything on the firewall.
 
 ## Installation
 
-**As a package (recommended)**, on a FreeBSD/OPNsense build host with the official plugins tree:
+**Pre-built package**, on the firewall as root (OPNsense 26.7, amd64), one line:
+
+```sh
+fetch -o - https://raw.githubusercontent.com/igortoledo007/opnsense-widget-sonar/main/install.sh | sh
+```
+
+[install.sh](install.sh) downloads the package from the releases page, checks it against the checksum written in the
+script and installs it. The same line ending in `| sh -s -- --remove` removes it. The package is not signed and
+is not an official OPNsense package.
+
+**Building the package yourself**, on a FreeBSD/OPNsense build host with the official plugins tree:
 
 ```sh
 git clone https://github.com/opnsense/plugins.git
