@@ -1,5 +1,7 @@
 # OPNsense widget: Sonar
 
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=igortoledo007_opnsense-widget-sonar&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=igortoledo007_opnsense-widget-sonar)
+
 A dashboard widget for OPNsense that visualizes the live firewall log: a radar, a world map with the remote
 countries, a flow view (origin › interface › service › decision) and other full-screen views made for a monitoring
 screen or a TV.
